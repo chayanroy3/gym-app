@@ -1,0 +1,8 @@
+project_id = "forge-gym"
+
+[functions.invite-member]
+verify_jwt = true
+
+[functions.send-payment-reminders]
+verify_jwt = false
+
